@@ -20,7 +20,7 @@
   },
   "dependencies": {
     "@hookform/resolvers": "^5.2.2",
-    "@bihoux.dev/ai-gateway": "^0.1.22",
+    "@bihoux.dev/ai-gateway": "npm:@lovable.dev/ai-gateway@0.1.22",
     "@radix-ui/react-accordion": "^1.2.12",
     "@radix-ui/react-alert-dialog": "^1.1.15",
     "@radix-ui/react-aspect-ratio": "^1.1.8",
@@ -75,7 +75,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^9.32.0",
-    "@bihoux.dev/vite-tanstack-config": "2.28.0",
+    "@bihoux.dev/vite-tanstack-config": "npm:@lovable.dev/vite-tanstack-config@2.28.0",
     "@testing-library/jest-dom": "^6.6.0",
     "@testing-library/react": "^16.0.0",
     "@types/node": "^22.16.5",
